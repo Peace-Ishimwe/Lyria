@@ -2,7 +2,7 @@ import React from 'react';
 
 const Video = () => {
   // Extract video ID from the URL: https://www.youtube.com/watch?v=KzHgoJvwnLw&pp=0gcJCbIJAYcqIYzv
-  const videoId = 'KzHgoJvwnLw';
+  const videoId = '6-0wZhDuRG0';
   const videoUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1`;
 
   return (
@@ -13,7 +13,7 @@ const Video = () => {
         </h1>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {Array.from({ length: 100 }, (_, index) => index).map((index) => (
+          {Array.from({ length: 48 }, (_, index) => index).map((index) => (
             <div 
               key={index} 
               className="bg-gray-800 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
